@@ -1,0 +1,6 @@
+{
+  "name": "Accessories Vala",
+  "description": "An AI-powered style, accessory, and grooming recommender for a premium personalized look.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
